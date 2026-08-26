@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WildGuard - Wildlife Conservation Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+
+        <div class="logo">
+            🐾 WildGuard
+        </div>
+
+        <div class="status">
+            ● System Online
+        </div>
+
+    </header>
+
+
+    <main class="dashboard">
+
+        <h1>Wildlife Conservation Dashboard</h1>
+
+        <p class="subtitle">
+            IoT-Based Wildlife Monitoring System
+        </p>
+
+
+        <section class="cards">
+
+            <div class="card">
+                <h2>🌡️ Temperature</h2>
+                <p class="value" id="temperature">29.4°C</p>
+                <span>Forest Area A</span>
+            </div>
+
+
+            <div class="card">
+                <h2>💧 Humidity</h2>
+                <p class="value" id="humidity">68%</p>
+                <span>Forest Area A</span>
+            </div>
+
+
+            <div class="card">
+                <h2>🐾 Wildlife Activity</h2>
+                <p class="value" id="wildlifeActivity">12</p>
+                <p class="activity-status" id="activityStatus">
+    🟢 Normal Activity
+</p>
+                <span>Detections Today</span>
+            </div>
+
+
+            <div class="card">
+                <h2>🚨 Active Alerts</h2>
+                <p class="value" id="activeAlerts">0</p>
+                <span>Requires Attention</span>
+            </div>
+
+        </section>
+        <section class="alert-box" id="alertBox">
+
+    <h2>🚨 System Alerts</h2>
+
+    <p id="alertMessage">
+        No active threats detected.
+    </p>
+
+</section>
+<section class="history-box">
+
+    <h2>📊 Wildlife Activity History</h2>
+
+    <canvas id="activityChart" width="800" height="300"></canvas>
+
+</section>
+
+
+        <section class="welcome-box">
+
+            <h2>Wildlife Monitoring</h2>
+
+            <p>
+                This system monitors environmental conditions,
+                wildlife activity and potential threats using
+                simulated IoT sensor data.
+            </p>
+
+        </section>
+<section class="status-box">
+
+    <h2>📡 Sensor & System Status</h2>
+
+    <div class="status-grid">
+
+        <div class="status-item">
+            <div>
+    <span>🌡️ Temperature Sensor</span>
+    <p class="sensor-value" id="temperatureValue">-- °C</p>
+</div>
+<strong id="temperatureStatus">● Online</strong>
+        </div>
+
+        <div class="status-item">
+    <div>
+        <span>💧 Humidity Sensor</span>
+        <p class="sensor-value" id="humidityValue">-- %</p>
+    </div>
+    <strong id="humidityStatus">● Online</strong>
+</div>
+
+        <div class="status-item">
+            <span>🐾 Wildlife Sensor</span>
+            <strong id="wildlifeStatus">● Online</strong>
+        </div>
+
+        <div class="status-item">
+            <span>📡 IoT Network</span>
+            <strong id="iotStatus">● Connected</strong>
+        </div>
+
+    </div>
+<p class="last-updated">
+    Last Updated: <span id="lastUpdated">--:--:--</span>
+</p>
+</section>
+<section class="risk-box">
+    <h2>🚨 Overall Risk Level</h2>
+
+    <div id="riskLevel" class="risk-low">
+        🟢 LOW RISK
+    </div>
+
+    <p id="riskMessage">
+        All monitored conditions are within normal range.
+    </p>
+</section>
+<section class="activity-log">
+
+    <h2>📋 Recent Monitoring Events</h2>
+
+    <div id="eventList">
+
+        <div class="event">
+            <span>🟢 System initialized</span>
+            <small>Just now</small>
+        </div>
+
+        <div class="event">
+            <span>🐾 Wildlife monitoring active</span>
+            <small>Just now</small>
+        </div>
+
+    </div>
+
+</section>
+    </main>
+<script src="script.js"></script>
+</body>
+
+</html>
